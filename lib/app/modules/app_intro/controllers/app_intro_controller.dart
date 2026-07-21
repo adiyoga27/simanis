@@ -1,5 +1,5 @@
 import 'package:carousel_slider/carousel_slider.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide CarouselController;
 import 'package:get/get.dart';
 import 'package:simanis/app/data/services/storage/storage.dart';
 import 'package:simanis/app/routes/app_pages.dart';

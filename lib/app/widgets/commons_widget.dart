@@ -49,7 +49,7 @@ class CustomWebView extends StatelessWidget {
     return InAppWebView(
       initialOptions: InAppWebViewGroupOptions(
           crossPlatform: InAppWebViewOptions(transparentBackground: true, supportZoom: false, preferredContentMode: UserPreferredContentMode.MOBILE)),
-      initialUrlRequest: URLRequest(url: Uri.parse(url), headers: headers),
+      initialUrlRequest: URLRequest(url: WebUri(url), headers: headers),
       onWebViewCreated: onWebViewCreated,
       onProgressChanged: onProgressChanged,
     );
